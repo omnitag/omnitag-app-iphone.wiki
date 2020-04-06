@@ -32,7 +32,7 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT,
 ```swift
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.CONTENT_GROUP : "Home"])
 ```
-- - -
+
 
 == Product Impressions
 ```swift
