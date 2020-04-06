@@ -1,3 +1,7 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 ## INDEX
 ### Table of Contents
 * [Send Action Beacon](#markdown-header-send-action-beacon)
