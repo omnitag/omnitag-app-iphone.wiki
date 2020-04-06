@@ -1,25 +1,7 @@
 :toc:
 :toc-placement!:
 toc::[]
-
-## INDEX
-### Table of Contents
-* [Send Action Beacon](#markdown-header-send-action-beacon)
-* [Complete Registration](#markdown-header-complete-registration)
-* [Content Group](#markdown-header-content-group)
-* [Product Impressions](#markdown-header-product-impressions)
-* [Product Click](#markdown-header-product-click)
-* [Product Detail Impressions](#markdown-header-product-detail-impressions)
-* [Add To Cart](#markdown-header-add-to-cart)
-* [Remove From Cart](#markdown-header-remove-from-cart)
-* [Promotion Impressions](#markdown-header-promotion-impressions)
-* [Promotion Clicks](#markdown-header-promotion-clicks)
-* [Purchases](#markdown-header-purchases)
-* [Refunds](#markdown-header-refunds)
-* [Checkout](#markdown-header-checkout)
-
-- - -
-
+= API
 == Send Action Beacon
 ```swift
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.EVENT_LABEL : ["123" : "abc",
@@ -28,9 +10,9 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadTy
                                                                                    PayloadType.EVENT_CATEGORY : "TestCategory",
                                                                                    PayloadType.EVENT_VALUE : 123])
 ```
-- - -
 
-## Complete Registration
+
+== Complete Registration
 ```swift
 var completeRegistration = CompleteRegistration()
 completeRegistration.birthdayYear = "1994"
@@ -44,15 +26,15 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT,
                                         PayloadType.EVENT_ACTION : EventActionType.COMPLETE_REGISTRATION,
                                         EventActionType.COMPLETE_REGISTRATION : completeRegistration])
 ```
-- - -
 
-## Content Group
+
+== Content Group
 ```swift
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.CONTENT_GROUP : "Home"])
 ```
 - - -
 
-## Product Impressions
+== Product Impressions
 ```swift
 var impression1 = Impression.init(id: "12345", name: "Triblend Android T-Shirt")
 impression1.price = "15.25"
@@ -83,9 +65,9 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.PAGEVIEW, dict: [Payloa
                                                                             PayloadType.CURRENCY_CODE : "TWD",
                                                                             DataType.IMPRESSIONS : impressions])
 ```
-- - -
 
-## Product Click
+
+== Product Click
 ```swift
 var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10.10", quantity: 1)
 product1.brand = "Omni_Brand"
@@ -100,9 +82,9 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadTy
                                                                         PayloadType.CURRENCY_CODE : "TWD",
                                                                         DataType.PRODUCTS : products])
 ```
-- - -
 
-## Product Detail Impressions
+
+== Product Detail Impressions
 ```swift
 var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10.10", quantity: 1)
 product1.brand = "Omni_Brand"
@@ -116,9 +98,9 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.PAGEVIEW, dict: [Payloa
                                                                             PayloadType.CURRENCY_CODE : "TWD",
                                                                             DataType.PRODUCTS : products])
 ```
-- - -
 
-## Add To Cart
+
+== Add To Cart
 ```swift
 var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10.10", quantity: 1)
 product1.brand = "Omni_Brand"
@@ -131,9 +113,9 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadTy
                                                                         PayloadType.CURRENCY_CODE : "TWD",
                                                                         DataType.PRODUCTS : products])
 ```
-- - -
 
-## Remove From Cart
+
+== Remove From Cart
 ```swift
 var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10.10", quantity: 1)
 product1.brand = "Omni_Brand"
@@ -146,9 +128,9 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadTy
                                                                         PayloadType.CURRENCY_CODE : "TWD",
                                                                         DataType.PRODUCTS : products])
 ```
-- - -
 
-## Promotion Impressions
+
+== Promotion Impressions
 ```swift
 var promotion1 = Promotion.init(id: "JUNE_PROMO13", name: "June Sale")
 promotion1.creative = "banner1"
@@ -161,9 +143,9 @@ promotion2.position = "slot2"
 let promotions : [Promotion] = [promotion1, promotion2]
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.PAGEVIEW, dict: [DataType.PROMOTIONS : promotions])
 ```
-- - -
 
-## Promotion Clicks
+
+== Promotion Clicks
 ```swift
 var promotion1 = Promotion.init(id: "JUNE_PROMO13", name: "June Sale")
 promotion1.creative = "banner1"
@@ -173,9 +155,9 @@ let promotions : [Promotion] = [promotion1]
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.PAGEVIEW, dict: [PayloadType.EVENT_ACTION : EventActionType.CLICK_PROMOTION,
                                                                             DataType.PROMOTIONS : promotions])
 ```
-- - -
 
-## Purchases
+
+== Purchases
 ```swift
 var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10.10", quantity: 1)
 product1.brand = "Omni_Brand"
@@ -190,9 +172,9 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadTy
                                                                         PayloadType.REVENUE : 20.20,
                                                                         DataType.PRODUCTS : products])
 ```
-- - -
 
-## Refunds
+
+== Refunds
 
 Full Refunds
 ```swift
@@ -217,9 +199,9 @@ var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10
                                                                             PayloadType.PRODUCT_ACTION : "custom_product_action",
                                                                             DataType.PRODUCTS : products])
 ```
-- - -
 
-## Checkout
+
+== Checkout
 ```swift
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.EVENT_ACTION : EventActionType.CLICK_CHECKOUT,
                                                                         PayloadType.PRODUCT_ACTION : "custom_product_action",
