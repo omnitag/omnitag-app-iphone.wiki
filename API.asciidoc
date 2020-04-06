@@ -176,14 +176,14 @@ OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadTy
 
 == Refunds
 
-Full Refunds
+=== Full Refunds
 ```swift
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.EVENT_ACTION : EventActionType.REFUND,
                                                                         PayloadType.TRANSACTION_ID : "ABC",
                                                                         PayloadType.PRODUCT_ACTION : "custom_product_action"])
 ```
 
-Partial Refunds
+=== Partial Refunds
 ```swift
 var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10.10", quantity: 1)
     product1.brand = "Omni_Brand"
