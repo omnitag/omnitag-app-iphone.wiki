@@ -20,7 +20,7 @@ toc::[]
 
 - - -
 
-## Send Action Beacon
+== Send Action Beacon
 ```swift
 OmniChaService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.EVENT_LABEL : ["123" : "abc",
                                                                                                               "321" : 123],
