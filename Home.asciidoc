@@ -1,4 +1,8 @@
-## AppDelegate initialization OmniChaService
+:toc:
+:toc-placement!:
+toc::[]
+
+== AppDelegate initialization OmniChaService
 
 OmniChaService.trackingID = "your_trackingID"
 
