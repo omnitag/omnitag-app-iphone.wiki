@@ -1,6 +1,8 @@
 :toc:
 :toc-placement!:
 toc::[]
+== Download and add OmniSegment framework in your project 
+https://github.com/omnitag/omnitag-app-iphone/tree/master/files/OmniSegment.framework[OmniSegment.framework]
 
 == AppDelegate initialization OmniSegmentService
 
