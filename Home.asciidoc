@@ -6,6 +6,8 @@ https://github.com/omnitag/omnitag-app-iphone/raw/master/files/OmniSegment.frame
 
 == AppDelegate initialization OmniSegmentService
 
+import OmniSegment
+
 OmniSegmentService.trackingID = "your_trackingID"
 
 OmniSegmentService.DEBUG = true
@@ -15,6 +17,7 @@ OmniSegmentService.configure()
 ```swift
 
 import UIKit
+import OmniSegment
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
