@@ -2,13 +2,13 @@
 :toc-placement!:
 toc::[]
 
-== AppDelegate initialization OmniChaService
+== AppDelegate initialization OmniSegmentService
 
-OmniChaService.trackingID = "your_trackingID"
+OmniSegmentService.trackingID = "your_trackingID"
 
-OmniChaService.DEBUG = true
+OmniSegmentService.DEBUG = true
 
-OmniChaService.configure()
+OmniSegmentService.configure()
 
 ```swift
 
@@ -21,9 +21,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
-        OmniChaService.trackingID = "OA-fece0556"
-        OmniChaService.DEBUG = true
-        OmniChaService.configure()
+        OmniSegmentService.trackingID = "OA-fece0556"
+        OmniSegmentService.DEBUG = true
+        OmniSegmentService.configure()
         return true
     }
 
