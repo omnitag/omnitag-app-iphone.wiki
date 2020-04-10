@@ -209,3 +209,15 @@ OmniSegmentService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [Paylo
                                                                         PayloadType.CHECKOUT_STEP_OPTION : currSelect,
                                                                         PayloadType.CHECKOUT_STEP : self.currRow])
 ```
+
+== Tracking open notification
+
+in AppDelegate
+```swift
+func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse, withCompletionHandler completionHandler: @escaping () -> Void) {
+        let content = response.notification.request.content
+        // omnisegment tracking notification open
+        OmniSegmentService.sharedInstance.processUserInfo(userInfo: content.userInfo)
+        completionHandler()
+    }
+```
