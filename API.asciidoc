@@ -215,9 +215,9 @@ OmniSegmentService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [Paylo
 in AppDelegate
 ```swift
 func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse, withCompletionHandler completionHandler: @escaping () -> Void) {
-        let content = response.notification.request.content
-        // omnisegment tracking notification open
-        OmniSegmentService.sharedInstance.processUserInfo(userInfo: content.userInfo)
-        completionHandler()
-    }
+    let content = response.notification.request.content
+    // omnisegment tracking notification open
+    OmniSegmentService.sharedInstance.processUserInfo(userInfo: content.userInfo)
+    completionHandler()
+}
 ```
