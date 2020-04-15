@@ -10,10 +10,10 @@ import OmniSegment
 
 OmniSegmentService.trackingID = "your_trackingID"
 
-_ if you want see collect url _
+// if you want see collect url
 OmniSegmentService.DEBUG = true
 
-_ if you want tracking switch page _
+// if you want tracking switch page
 OmniSegmentService.configure()
 
 ```swift
