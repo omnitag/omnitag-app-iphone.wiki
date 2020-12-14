@@ -171,6 +171,7 @@ let product3 = Product.init(id: "product3_id", name: "product3_name", price: "15
 let products : [Product] = [product1, product2, product3]
 OmniSegmentService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.EVENT_ACTION : EventActionType.PURCHASE,
                                                                         PayloadType.REVENUE : 20.20,
+                                                                        PayloadType.TRANSACTION_ID : "ABC-12345",
                                                                         DataType.PRODUCTS : products])
 ```
 
