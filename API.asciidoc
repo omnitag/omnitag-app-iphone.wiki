@@ -206,7 +206,6 @@ var product1 = Product.init(id: "product1_id", name: "product1_name", price: "10
 == Checkout
 ```swift
 OmniSegmentService.sharedInstance.logEvent(hit_type: HitType.EVENT, dict: [PayloadType.EVENT_ACTION : EventActionType.CLICK_CHECKOUT,
-                                                                        PayloadType.PRODUCT_ACTION : "custom_product_action",
                                                                         PayloadType.CHECKOUT_STEP_OPTION : currSelect,
                                                                         PayloadType.CHECKOUT_STEP : self.currRow])
 ```
